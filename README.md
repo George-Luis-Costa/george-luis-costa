@@ -10,7 +10,6 @@ Computer Engineer focused on building scalable web and cross-platform mobile app
 ### 👨‍💻 About Me
 
 - 🔭 **What I've Built:** Led the end-to-end development of a production **React Native & Expo** mobile ecosystem at **Pixelti**, integrating IoT gateways and smart devices via **MQTT, REST APIs, Bluetooth, Matter, and mDNS (Zeroconf)** local-mode discovery, alongside maintaining legacy **Ionic/Angular** applications.
-- 🌱 **Currently Exploring:** **AI-Assisted Software Engineering**, **Spec-Driven Development (SDD)**, **Behavior/Test-Driven Development (BDD/TDD)**, and **Model Context Protocol (MCP)** architectures.
 - 💬 **Ask me about:** Cross-platform mobile architecture, local-first IoT communication protocols, automated testing contracts, and app store deployment pipelines.
 
 ---
